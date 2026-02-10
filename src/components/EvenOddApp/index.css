@@ -1,0 +1,49 @@
+.background-container{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+     background: linear-gradient(to bottom, #ff6e7f, #bfe9ff);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.count-heading{
+    color : #0f172a;
+    font-size: 24px;
+    font-family: "Roboto";
+    margin-bottom: 20px;    
+    font-weight: 600;
+
+}
+.count-description{
+    color: #334155 ;
+    font-size: 18px;
+    margin-top: 0;
+    font-family: "Roboto";
+}
+
+.increment-button{
+    color: "#1e293b" ;
+    background-color: #ffffff;
+    font-family: "Roboto";
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);       
+}
+
+.random-number-description{
+    color: "#1e293b" ;
+    font-family: "Roboto";
+    font-size: 15px;
+    padding: 10px;
+ 
+}
